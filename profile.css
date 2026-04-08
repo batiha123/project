@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --ig-bg: #fafafa;
+  --ig-surface: #ffffff;
+  --ig-border: #dbdbdb;
+  --ig-border-soft: #efefef;
+  --ig-text: #262626;
+  --ig-muted: #8e8e8e;
+  --ig-link: #0095f6;
+  --ig-link-hover: #1877f2;
+}
+
+body {
+  margin: 0;
+  padding: 28px 12px 48px;
+  font-family: "Helvetica Neue", "Avenir Next", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #ffffff 0%, #f6f6f6 34%, var(--ig-bg) 100%);
+  color: var(--ig-text);
+  line-height: 1.45;
+}
+
+.back {
+  display: inline-block;
+  margin: 0 auto 14px;
+  max-width: 935px;
+  width: 100%;
+  text-decoration: none;
+  color: var(--ig-link);
+  font-weight: 600;
+}
+
+.back:hover {
+  color: var(--ig-link-hover);
+}
+
+.search-container,
+.search-results,
+.profile-container {
+  max-width: 935px;
+  margin: 0 auto 16px;
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(38, 38, 38, 0.05);
+}
+
+.search-container {
+  padding: 14px;
+}
+
+.search-container form {
+  display: flex;
+  gap: 8px;
+}
+
+.search-container input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--ig-border);
+  background: #fafafa;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  color: var(--ig-text);
+}
+
+.search-container input:focus {
+  border-color: #c7c7c7;
+  background: #fff;
+}
+
+.search-container button {
+  border: 0;
+  border-radius: 10px;
+  background: var(--ig-link);
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-container button:hover {
+  background: var(--ig-link-hover);
+}
+
+.search-results {
+  padding: 10px;
+}
+
+.search-results strong {
+  display: block;
+  margin: 4px 6px 8px;
+  font-size: 13px;
+  color: var(--ig-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.search-results a {
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: var(--ig-text);
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.search-results a:hover {
+  background: #f8f8f8;
+}
+
+.profile-container {
+  padding: 24px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--ig-border-soft);
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--ig-border);
+}
+
+.profile-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 350;
+}
+
+.edit-btn {
+  display: inline-block;
+  text-decoration: none;
+  margin-left: auto;
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--ig-border);
+  background: #fff;
+  color: var(--ig-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #f7f7f7;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 42px;
+  margin: 18px 0 24px;
+  text-align: center;
+}
+
+.profile-stats div {
+  min-width: 110px;
+  padding: 4px;
+}
+
+.profile-stats strong {
+  font-size: 19px;
+  color: var(--ig-text);
+}
+
+.profile-posts .post {
+  border: 1px solid var(--ig-border);
+  border-radius: 14px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.profile-posts .post p {
+  margin: 0;
+  padding: 14px 14px 10px;
+  font-size: 15px;
+}
+
+.profile-posts img {
+  width: 100%;
+  display: block;
+  margin-top: 0;
+  border-top: 1px solid var(--ig-border-soft);
+  border-bottom: 1px solid var(--ig-border-soft);
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.profile-posts small {
+  display: block;
+  padding: 10px 14px 14px;
+  color: var(--ig-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 18px 8px 40px;
+  }
+
+  .search-container form {
+    flex-direction: column;
+  }
+
+  .profile-container {
+    padding: 16px;
+  }
+
+  .profile-header {
+    justify-content: center;
+    text-align: center;
+    gap: 14px;
+    padding-bottom: 16px;
+  }
+
+  .profile-pic {
+    width: 108px;
+    height: 108px;
+  }
+
+  .profile-header h2 {
+    width: 100%;
+    font-size: 24px;
+  }
+
+  .edit-btn {
+    margin: 0;
+  }
+
+  .profile-stats {
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 14px 0 18px;
+  }
+
+  .profile-stats div {
+    min-width: 90px;
+  }
+}

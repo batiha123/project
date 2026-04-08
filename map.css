@@ -1,0 +1,267 @@
+:root {
+    --ig-bg: #fafafa;
+    --ig-surface: #ffffff;
+    --ig-border: #dbdbdb;
+    --ig-soft-border: #efefef;
+    --ig-text: #262626;
+    --ig-muted: #8e8e8e;
+    --ig-blue: #0095f6;
+    --ig-blue-hover: #1877f2;
+    --ig-green: #2ca54b;
+    --ig-red: #e5484d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top right, #ffffff 0%, #f5f5f5 38%, var(--ig-bg) 100%);
+    color: var(--ig-text);
+}
+
+header {
+    height: 64px;
+    background: var(--ig-surface);
+    border-bottom: 1px solid var(--ig-border);
+    padding: 0 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ig-blue);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14px;
+}
+
+.user-info a {
+    color: var(--ig-blue) !important;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    min-height: calc(100vh - 64px);
+}
+
+.map-container {
+    position: relative;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+    min-height: calc(100vh - 64px);
+}
+
+.sidebar {
+    background: var(--ig-surface);
+    border-left: 1px solid var(--ig-border);
+    padding: 18px;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--ig-soft-border);
+}
+
+.form-group {
+    margin-bottom: 13px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #4f4f4f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    border: 1px solid var(--ig-border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #bcbcbc;
+    background: #fff;
+}
+
+.btn {
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary {
+    width: 100%;
+    background: var(--ig-blue);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--ig-blue-hover);
+}
+
+.btn-success {
+    background: var(--ig-green);
+    color: #fff;
+}
+
+.btn-danger {
+    background: var(--ig-red);
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-sm {
+    font-size: 12px;
+    padding: 8px 10px;
+}
+
+.saved-routes {
+    margin-top: 22px;
+}
+
+.saved-routes h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.route-item,
+.info-box,
+.distance-info,
+.route-details {
+    border: 1px solid var(--ig-border);
+    border-radius: 12px;
+    background: #fff;
+    padding: 13px;
+}
+
+.route-item {
+    margin-bottom: 10px;
+    border-left: 3px solid var(--ig-blue);
+}
+
+.route-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.route-name {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.route-distance {
+    background: #eaf5ff;
+    color: #0b5d9b;
+    border-radius: 999px;
+    font-size: 12px;
+    padding: 3px 9px;
+}
+
+.route-date {
+    color: var(--ig-muted);
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.route-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--ig-blue);
+    font-weight: 600;
+}
+
+.info-box {
+    margin-bottom: 12px;
+    background: #f8fbff;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.distance-info {
+    margin: 14px 0;
+    text-align: center;
+    background: #fcfcfc;
+}
+
+.distance-value {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--ig-blue);
+}
+
+.draw-controls {
+    border: 1px solid var(--ig-border);
+    border-radius: 12px;
+    background: #fcfcfc;
+    padding: 12px;
+    text-align: center;
+    margin: 12px 0;
+}
+
+.draw-start {
+    background: var(--ig-green);
+    color: #fff;
+}
+
+.draw-clear {
+    background: var(--ig-red);
+    color: #fff;
+}
+
+.route-details {
+    margin: 10px 0 14px;
+    background: #fffbea;
+    border-left: 3px solid #f4c84f;
+}
+
+@media (max-width: 980px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    #map {
+        min-height: 54vh;
+    }
+
+    .sidebar {
+        border-left: 0;
+        border-top: 1px solid var(--ig-border);
+    }
+}
